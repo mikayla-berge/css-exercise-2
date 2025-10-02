@@ -1,0 +1,56 @@
+html{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #ec2c73
+}
+
+.menu{
+    font-weight: 400;
+    color: #e1c4cf;
+}
+
+.course-hours{
+    background-color: #F8D8E4;
+    border-style: solid;
+    border-radius: 20px;
+    border-width: 5px;
+    padding: 8px;
+    margin: 16px;
+    color: #FF91B9;
+}
+
+.course-dishes{
+    color: #F8D8E4;
+    border-style: solid;
+    border-radius: 20px;
+    border-width: 10px;
+    padding: 8px;
+    margin: 16px;
+}
+
+.dish{
+    background-color: #F8D8E4;
+    border-style: solid;
+    border-radius: 10px;
+    border-width:4px;
+    padding: 8px;
+    margin: 16px;
+    color: #FF91B9;
+}
+
+.seperator{
+    border: solid;
+    border-width: 1px;
+    border-color: #FF91B9
+}
+
+.boxes{
+    background-color: #FFC8DD;
+    list-style-type: none;
+    border-style: solid;
+    border-radius: 8px;
+    border-width:3px;
+    border-color:#FF91B9;
+    padding: 6px;
+    display: inline-block;
+    margin: 4px;  
+}
